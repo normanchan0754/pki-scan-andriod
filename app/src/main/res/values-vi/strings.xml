@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Norman PKI Scanner</string>
+    <string name="app_description">Công cụ quét mã vạch / QR cho PKI (bản Android)</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_setting">Cài đặt</string>
+    <string name="nav_about">Giới thiệu</string>
+    <string name="manual_title">Hướng dẫn</string>
+    <string name="manual_guide">1. Nhấn dấu \"+\" màu đỏ để bắt đầu quét liên tục.\n2. Nhấn Quay lại hoặc X trong màn hình quét để dừng.\n3. Kết quả hiển thị trong danh sách.\n4. Nhấn vào một mục để xóa.\n5. Biểu tượng thùng rác xóa tất cả.\n6. Chia sẻ: nhấn để chia sẻ văn bản, nhấn giữ để tải lên máy chủ.</string>
+    <string name="switch_dept">Đã chuyển sang bộ phận: %1$s</string>
+    <string name="delete_item">Đã xóa mục</string>
+    <string name="delete_all_confirm">Xóa tất cả kết quả quét?</string>
+    <string name="delete_all_desc">Thao tác này sẽ xóa %1$d dữ liệu quét</string>
+    <string name="select_config">Chọn cấu hình quét</string>
+    <string name="cancel">Hủy</string>
+    <string name="confirm_clear">Xác nhận xóa</string>
+    <string name="delete">Xóa</string>
+    <string name="duplicate_ignored">Trùng lặp, đã bỏ qua</string>
+    <string name="scan_failed">Quét thất bại</string>
+    <string name="uploading">Đang tải lên…</string>
+    <string name="upload_success">Tải lên thành công: %1$s</string>
+    <string name="upload_failed">Tải lên thất bại: %1$s</string>
+    <string name="no_data_download">Không có dữ liệu để chia sẻ</string>
+    <string name="no_data_upload">Không có dữ liệu để tải lên</string>
+    <string name="count">Số lượng</string>
+    <string name="share">Chia sẻ</string>
+    <string name="confirm_share_desc">Chia sẻ %1$d mục dưới dạng văn bản? Danh sách sẽ bị xóa sau đó.</string>
+    <string name="confirm_upload">Xác nhận tải lên?</string>
+    <string name="confirm_upload_desc">Sắp tải %1$d mục lên máy chủ</string>
+    <string name="confirm_upload_desc2">Danh sách hiện tại sẽ bị xóa sau khi tải lên</string>
+    <string name="loading_config">Đang tải cấu hình bộ phận…</string>
+    <string name="loaded_departments">Đã tải %1$d bộ phận!</string>
+    <string name="load_failed">Tải thất bại: %1$s</string>
+    <string name="url_cannot_empty">URL không được để trống</string>
+    <string name="configuration">Cấu hình</string>
+    <string name="remote_url">URL từ xa</string>
+    <string name="load_remote">Tải cấu hình</string>
+    <string name="scan_interval">Khoảng thời gian quét</string>
+    <string name="saved_interval">Đã lưu khoảng quét: %1$d ms</string>
+    <string name="current_items">Hiện tại (%1$d mục):</string>
+    <string name="no_config_items">Không có mục cấu hình</string>
+    <string name="designer">Thiết kế</string>
+    <string name="scan_qr_to_load_config">Quét QR để tải cấu hình</string>
+    <string name="scan_cancelled_or_empty">Đã hủy quét hoặc không có nội dung</string>
+    <string name="invalid_content_missing_special_char">Kết quả không hợp lệ: thiếu ký tự bắt buộc</string>
+</resources>

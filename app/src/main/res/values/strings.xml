@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Norman PKI Scanner</string>
+    <string name="app_description">Barcode / QR scanner for PKI (Android edition)</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_setting">Settings</string>
+    <string name="nav_about">About</string>
+    <string name="manual_title">Manual</string>
+    <string name="manual_guide">1. Tap the red \"+\" to start continuous scanning.\n2. Press Back or X in the scan window to stop.\n3. Results appear in the list.\n4. Tap an item to delete it.\n5. The trash icon clears all results.\n6. Share: tap to share as text, long-press to upload to the server.</string>
+    <string name="switch_dept">Switched to department: %1$s</string>
+    <string name="delete_item">Item deleted</string>
+    <string name="delete_all_confirm">Clear all scan results?</string>
+    <string name="delete_all_desc">This will clear %1$d scan entries</string>
+    <string name="select_config">Select scan configuration</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm_clear">Confirm clear</string>
+    <string name="delete">Delete</string>
+    <string name="duplicate_ignored">Duplicate, ignored</string>
+    <string name="scan_failed">Scan failed</string>
+    <string name="uploading">Uploading…</string>
+    <string name="upload_success">Uploaded: %1$s</string>
+    <string name="upload_failed">Upload failed: %1$s</string>
+    <string name="no_data_download">No data to share</string>
+    <string name="no_data_upload">No data to upload</string>
+    <string name="count">Count</string>
+    <string name="share">Share</string>
+    <string name="confirm_share_desc">Share %1$d entries as text? The list will be cleared afterwards.</string>
+    <string name="confirm_upload">Confirm upload?</string>
+    <string name="confirm_upload_desc">About to upload %1$d entries to the server</string>
+    <string name="confirm_upload_desc2">The current list will be cleared after upload</string>
+    <string name="loading_config">Loading department configuration…</string>
+    <string name="loaded_departments">Loaded %1$d departments!</string>
+    <string name="load_failed">Load failed: %1$s</string>
+    <string name="url_cannot_empty">URL cannot be empty</string>
+    <string name="configuration">Configuration</string>
+    <string name="remote_url">Remote URL</string>
+    <string name="load_remote">Load remote</string>
+    <string name="scan_interval">Scan interval</string>
+    <string name="saved_interval">Scan interval saved: %1$d ms</string>
+    <string name="current_items">Current (%1$d items):</string>
+    <string name="no_config_items">No configuration items</string>
+    <string name="designer">Designer</string>
+    <string name="scan_qr_to_load_config">Scan QR to load config</string>
+    <string name="scan_cancelled_or_empty">Scan cancelled or empty</string>
+    <string name="invalid_content_missing_special_char">Invalid result: missing required character</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Norman PKI 掃描器</string>
+    <string name="app_description">PKI 條碼 / QR Code 掃描工具（Android 版）</string>
+    <string name="nav_home">首頁</string>
+    <string name="nav_setting">設定</string>
+    <string name="nav_about">關於</string>
+    <string name="manual_title">使用手冊</string>
+    <string name="manual_guide">1. 點擊紅色「+」開始連續掃描。\n2. 在掃描畫面按返回鍵或 X 停止。\n3. 掃描結果會顯示在列表中。\n4. 點擊項目可刪除。\n5. 垃圾桶圖示可清除全部結果。\n6. 分享按鈕：短按以文字分享，長按上傳到伺服器。</string>
+    <string name="switch_dept">已切換到部門：%1$s</string>
+    <string name="delete_item">項目已刪除</string>
+    <string name="delete_all_confirm">清除所有掃描結果？</string>
+    <string name="delete_all_desc">此操作將清除 %1$d 條掃描數據</string>
+    <string name="select_config">選擇掃描配置</string>
+    <string name="cancel">取消</string>
+    <string name="confirm_clear">確認清除</string>
+    <string name="delete">刪除</string>
+    <string name="duplicate_ignored">重複，已忽略</string>
+    <string name="scan_failed">掃描失敗</string>
+    <string name="uploading">上傳中…</string>
+    <string name="upload_success">上傳成功：%1$s</string>
+    <string name="upload_failed">上傳失敗：%1$s</string>
+    <string name="no_data_download">沒有可分享的數據</string>
+    <string name="no_data_upload">沒有可上傳的數據</string>
+    <string name="count">計數</string>
+    <string name="share">分享</string>
+    <string name="confirm_share_desc">以文字分享 %1$d 條數據？分享後列表將被清除。</string>
+    <string name="confirm_upload">確認上傳？</string>
+    <string name="confirm_upload_desc">即將上傳 %1$d 條數據到伺服器</string>
+    <string name="confirm_upload_desc2">上傳後當前列表將被清除</string>
+    <string name="loading_config">載入部門配置中…</string>
+    <string name="loaded_departments">已載入 %1$d 個部門！</string>
+    <string name="load_failed">載入失敗：%1$s</string>
+    <string name="url_cannot_empty">URL 不能為空</string>
+    <string name="configuration">配置</string>
+    <string name="remote_url">遠端 URL</string>
+    <string name="load_remote">載入遠端設定</string>
+    <string name="scan_interval">掃描間隔</string>
+    <string name="saved_interval">已儲存掃描間隔：%1$d 毫秒</string>
+    <string name="current_items">當前（%1$d 個項目）：</string>
+    <string name="no_config_items">沒有配置項目</string>
+    <string name="designer">設計師</string>
+    <string name="scan_qr_to_load_config">掃描 QR Code 載入設定</string>
+    <string name="scan_cancelled_or_empty">掃描取消或未取得內容</string>
+    <string name="invalid_content_missing_special_char">無效的結果，未包括特定字符</string>
+</resources>
